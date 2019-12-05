@@ -1,6 +1,5 @@
 # Welcome to the CommonUtil wiki!
 
-# CommonUtil
 * <b>Desc: A common utils jar for using redis elasticsearch Rest and file even more these.</b>
 
 ## Download
