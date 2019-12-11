@@ -1,4 +1,4 @@
-### HttpCommonUtil
+### RestTemplateUtil
 #### 1.Import it in your application
 ```java
 @SpringBootApplication
